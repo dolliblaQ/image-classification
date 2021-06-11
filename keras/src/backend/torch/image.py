@@ -1190,3 +1190,5 @@ def scale_and_translate(
         kernel,
         antialias,
     )
+
+# updated 2021-06-11T17:22:05
