@@ -186,3 +186,5 @@ def get_word_index(path="imdb_word_index.json"):
     )
     with open(path) as f:
         return json.load(f)
+
+# updated 2022-04-04T08:19:51
