@@ -331,3 +331,5 @@ class StackedRNNTest(testing.TestCase):
         stacked_rnn = layers.RNN(rnn_cells)
         output = stacked_rnn(sequence, mask=mask)
         self.assertAllClose(np.array([[0.7793], [0.5998]]), output, atol=1e-4)
+
+# updated 2022-04-25T15:53:50
