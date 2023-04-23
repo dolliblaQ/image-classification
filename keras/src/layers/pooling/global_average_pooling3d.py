@@ -67,3 +67,5 @@ class GlobalAveragePooling3D(BaseGlobalPooling):
         if self.data_format == "channels_last":
             return ops.mean(inputs, axis=[1, 2, 3], keepdims=self.keepdims)
         return ops.mean(inputs, axis=[2, 3, 4], keepdims=self.keepdims)
+
+# updated 2023-04-23T23:42:48
