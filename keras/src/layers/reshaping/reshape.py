@@ -77,3 +77,5 @@ class Reshape(Layer):
         config = {"target_shape": self.target_shape}
         base_config = super().get_config()
         return {**base_config, **config}
+
+# updated 2024-07-31T22:15:48
