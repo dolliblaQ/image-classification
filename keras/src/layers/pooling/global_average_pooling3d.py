@@ -69,3 +69,5 @@ class GlobalAveragePooling3D(BaseGlobalPooling):
         return ops.mean(inputs, axis=[2, 3, 4], keepdims=self.keepdims)
 
 # updated 2023-04-23T23:42:48
+
+# updated 2024-12-08T13:35:18
