@@ -757,3 +757,5 @@ class OneHotMeanIoU(MeanIoU):
             "sparse_y_pred": self.sparse_y_pred,
             "axis": self.axis,
         }
+
+# updated 2025-09-28T13:20:17
