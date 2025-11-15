@@ -217,3 +217,5 @@ class MeanMetricWrapper(Mean):
         if "fn" in config:
             config = serialization_lib.deserialize_keras_object(config)
         return cls(**config)
+
+# updated 2025-11-15T08:21:39
